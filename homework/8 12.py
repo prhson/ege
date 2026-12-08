@@ -1,10 +1,10 @@
 from itertools import *
 n = 0
-for s in product('БМНРЮ', repeat = 6):
+for s in product('МОЛЬ', repeat = 5):
    n += 1
    s = ''.join(s)
-   if n % 2 != 0 and s[0] != 'М':
-       if s.count('Р') >= 2 and 'Ю' not in s:
+   if  s[0] != 'Я':
+       if s.count('Ь') <= 1 and 'ЮЮ' not in s:
            print(n)
 #Все 6-буквенные слова, составленные из букв Б, М, Ю, Р, Н, записаны в алфавитном порядке и пронумерованы.
 

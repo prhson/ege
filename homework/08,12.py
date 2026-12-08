@@ -1,7 +1,7 @@
 from itertools import permutations
 
 # Множество set оставляет только различные перестановки: дубликаты исчезают
-words = set(permutations('КИДАЛА', 5))
+words = set(permutations('МОЛЬ', 5))
 count = 0
 
 for letters in words:
@@ -9,8 +9,7 @@ for letters in words:
     word = ''.join(letters)
 
     # Проверяем ограничения на полученную перестановку
-    if all(word[i] != word[i + 1] for i in range(4)):
-        count += 1
+count += 1
 
 print(count)
 #Какое количество 5-буквенных слов вы сможете составить из перестановки букв слова «КИДАЛА»?
