@@ -1,6 +1,6 @@
 from itertools import product
 
 ans = 0
-for val in product('моль',repeat=5):
+for val in product('ПЛАНЕР',repeat=5):
     val = ''.join(val)
-    if 'оь' in val and  'ьь' not in val and val []
+    if 'П' not in  val or 'Р' not in val and 'А'=2  val []

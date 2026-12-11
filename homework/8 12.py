@@ -1,6 +1,6 @@
 from itertools import *
 n = 0
-for s in product('МОЛЬ', repeat = 5):
+for s in product('ПЛАНЕР', repeat = 5):
    n += 1
    s = ''.join(s)
    if  s[0] != 'Я':
