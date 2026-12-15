@@ -38,3 +38,19 @@ for x in 0, 1:
 
                 # Когда F по таблице то ложно, то истинно
                 print(x, y, z, w)
+
+
+
+
+#######################################################################
+# args
+
+def f(name, age):
+    return f'Клиенту {name} исполнилось {age} лет'
+
+data =['ANTON',67]
+print(f(*data))
+
+# kwargs - keybord
+data_key = {'name':'anton','age':52}
+print(f(**data_key))
