@@ -1,6 +1,10 @@
-from itertools import product
-
-alph = sorted('АВЛОР')
-
-for pos,val in enumerate(product(alph,repeat=4),start=1):
-    val = '.join'
+from itertools import*
+k=0
+for i in product('АЕКНТЦ',repeat=5):
+    a=''.join(i)
+    k+=1
+    if k%2==0 and a[0] not in 'АЕК' and a.count('Ц')>=2:
+        print(k)
+        break
+#Определите, под каким номером в этом списке стоит первое слово с чётным номером
+# которое не начинается с букв А, Е или К и при этом содержит в своей записи не менее двух букв Ц.
